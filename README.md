@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # 🔋 Energy Consumption Prediction using Machine Learning
 
@@ -77,3 +78,6 @@ Using a regression algorithm, the model learns patterns from data and predicts f
 ### 👩‍💻 Developed by:
 **Juliette**  
 AICTE Internship (Machine Learning Domain)
+=======
+# Energy-Consumption-Prediction
+>>>>>>> 99cd840e3f896e9e2ecd917f54a477be38d78db5
